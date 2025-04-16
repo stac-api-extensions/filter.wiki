@@ -1,1 +1,1 @@
-- <https://github.com/stac-api-extensions/filter/wiki/Getting-Started-with-Implementation>
+- [Getting Started with Implementation](Getting-Started-with-Implementation)
