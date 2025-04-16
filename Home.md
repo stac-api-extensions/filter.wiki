@@ -1,1 +1,1 @@
-Welcome to the filter wiki!
+- <https://github.com/stac-api-extensions/filter/wiki/Getting-Started-with-Implementation>
